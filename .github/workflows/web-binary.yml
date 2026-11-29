@@ -33,7 +33,7 @@ jobs:
 
       - name: build frontend (embedded assets)
         run: |
-          git clone --depth 1 https://github.com/yi-nology/k7s-frontend.git k7s-frontend
+          git clone --depth 1 https://github.com/kube-mate/k7s-frontend.git k7s-frontend
           cd k7s-frontend
           pnpm install --frozen-lockfile
           pnpm build

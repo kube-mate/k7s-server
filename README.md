@@ -102,5 +102,5 @@ cargo build --release --features mcp --bin k7s-mcp
 
 ```bash
 # 从父目录 (包含 k7s-server, k7s-core, k7s-deps, dist/)
-docker build -t ghcr.io/yi-nology/k7s:latest -f k7s-server/Dockerfile .
+docker build -t ghcr.io/kube-mate/k7s:latest -f k7s-server/Dockerfile .
 ```

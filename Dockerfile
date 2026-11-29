@@ -11,7 +11,7 @@
 #   - dist/                     (pre-built frontend)
 #
 # Build from the repo root:
-#   docker build -t ghcr.io/yi-nology/k7s:latest \
+#   docker build -t ghcr.io/kube-mate/k7s:latest \
 #     -f crates/k7s-server/Dockerfile .
 
 # ─────────────────────────────────────────────────────────────────
